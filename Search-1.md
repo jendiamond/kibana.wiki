@@ -179,7 +179,7 @@ GET apps-news-heading-jendiamond/_search
 
 ###  How many documents/hits?
 What are the **Total number of hits**? 10, 000?  
-The most there can be is 10,000
+The most there can be is 10,000  
 "relation" : "gte". gte means _greater than or equal to_ 10,000 hits
 
 ```
@@ -191,8 +191,8 @@ The most there can be is 10,000
     "max_score" : 1.0,
 ```
 
-### To get the exact total number of documents/hits
-GET apps-news-heading-jendiamond/_search
+### To get the exact total number of documents/hits. 
+GET apps-news-heading-jendiamond/_search  
 { "track_total_hits": true }
 
 This returns:
