@@ -6,7 +6,7 @@ Be sure to be on the VPN
 + apps-test-current-library-website/
 + apps-news-heading-jendiamond
 
-## Upload files
+## [Upload files](https://kibana.library.ucla.edu/s/apps-team/app/home#/)
 ### Find the **Upload a File** link on the Home page
 ![Screenshot 2024-11-04 at 12 20 21 PM](https://github.com/user-attachments/assets/7f5e3edc-ab9d-4bfc-a638-ec7c3d52e182)
 
