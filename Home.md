@@ -12,9 +12,25 @@ Be sure to be on the VPN
 ### Find the **Upload a File** link on the Home page
 ![Screenshot 2024-11-04 at 12 20 21 PM](https://github.com/user-attachments/assets/7f5e3edc-ab9d-4bfc-a638-ec7c3d52e182)
 
+
 ### This is the HOME page
 
 ![Screenshot 2024-11-04 at 12 19 25 PM](https://github.com/user-attachments/assets/3584b50e-044b-4fe7-9290-4ecae19acc73)
+
+### Click the **Upload a File** link
+![Screenshot 2024-11-04 at 12 23 29 PM](https://github.com/user-attachments/assets/23371881-8c03-4b37-b66a-2cffed7e0eef)
+
+### Drag the file in
+![Screenshot 2024-11-04 at 12 25 12 PM](https://github.com/user-attachments/assets/daf607f4-423e-434a-ab56-309568269ea8)
+
+### View the Data / Click **Import**
+![Screenshot 2024-11-04 at 12 27 55 PM](https://github.com/user-attachments/assets/9219833a-830d-40d0-8500-6d44b22530e9)
+
+### Add a name for your index and click on Import
+
+![Screenshot 2024-11-04 at 12 34 31 PM](https://github.com/user-attachments/assets/52ea2ec1-a2f9-4095-9f03-a4e76782c365)
+
+These screenshots are a re-inactment. I actually called my index: apps-news-heading-jendiamond
 
 ---
 
