@@ -106,5 +106,9 @@ GET apps-news-heading-jendiamond/_search
 
 This returns:
 ```
-
+  "hits" : {
+    "total" : {
+      "value" : 8388,
+      "relation" : "eq"
+    },
 ```
