@@ -1,6 +1,6 @@
 # Searching in Elastic Search
 
-[Combination of Query & Aggregation Requests]()
+[Combination of Query & Aggregation Requests](https://github.com/jendiamond/kibana/wiki/Search-1#combination-of-query--aggregation-requests)
 
 ## Retrieve all documents from an index
 
