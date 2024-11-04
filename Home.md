@@ -6,12 +6,10 @@ Be sure to be on the VPN
 + apps-test-current-library-website/
 + apps-news-heading-jendiamond
 
-## [Upload files](https://kibana.library.ucla.edu/s/apps-team/app/management/ingest/ingest_pipelines)
-+ Dev Management Tools 
-    + Ingest Pipelines
+## Upload files
++ Find the Upload Files link on the Home page
 
-![Screenshot 2024-11-04 at 10 51 53 AM](https://github.com/user-attachments/assets/e892b403-ed4e-494c-8fec-a181c1b692af)
-
+![Screenshot 2024-11-04 at 12 19 25 PM](https://github.com/user-attachments/assets/3584b50e-044b-4fe7-9290-4ecae19acc73)
 
 
 ## [Find files](https://kibana.library.ucla.edu/s/apps-team/app/management/kibana/indexPatterns/patterns/5a5a2590-988e-11ef-8009-8de42839b8f4#/?_a=(tab:indexedFields)) 
@@ -43,3 +41,7 @@ Recall
 Precision
 Recall
 Scoring
+
+
+
+AI tools offered to all UCLA staff (Microsoft Copilot and Google Gemini)
