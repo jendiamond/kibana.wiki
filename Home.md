@@ -7,7 +7,10 @@ Be sure to be on the VPN
 + apps-news-heading-jendiamond
 
 ## Upload files
-+ Find the Upload Files link on the Home page
+### Find the **Upload a File** link on the Home page
+![Screenshot 2024-11-04 at 12 20 21 PM](https://github.com/user-attachments/assets/7f5e3edc-ab9d-4bfc-a638-ec7c3d52e182)
+
+### This is the HOME page
 
 ![Screenshot 2024-11-04 at 12 19 25 PM](https://github.com/user-attachments/assets/3584b50e-044b-4fe7-9290-4ecae19acc73)
 
