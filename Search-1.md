@@ -74,6 +74,8 @@ The most there can be is 10,000
 ```
 
 ### To get the exact total number of documents/hits. 
+if relation is eq that means the exact nuber of hits.
+
 GET apps-news-heading-jendiamond/_search  
 { "track_total_hits": true }
 
@@ -84,4 +86,25 @@ This returns:
       "value" : 209527,
       "relation" : "eq"
     },
+```
+
+---
+
+### Date Range query
+
+GET apps-news-heading-jendiamond/_search  
+{
+  "query": {
+    "range": {
+      "date": {
+        "gte": "2015-06-20",
+        "lte": "2015-09-22"
+      }
+    }
+  }
+}
+
+This returns:
+```
+
 ```
