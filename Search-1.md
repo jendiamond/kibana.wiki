@@ -146,14 +146,6 @@ GET apps-news-heading-jendiamond/_search
 ```
 
 ### Aggregation Report
-You will find the aggregations report under the hits (collapse the hits in the return by using the arrow)
-![Screenshot 2024-11-04 at 3 41 13 PM](https://github.com/user-attachments/assets/3192aebb-30d5-43c7-85b5-e9b01b874f7f)
-
-#### The aggregation report looks like this:  
-"buckets" give you  
-+ an array of all the categories that exist
-+ The name of the category `"key" : "POLITICS"`
-+ The amount of documents in that category `"doc_count" : 35602`
 
 The Syntax:
 ```
@@ -185,7 +177,16 @@ GET apps-news-heading-jendiamond/_search
 }
 ```
 
-The result:
+### The result:
+You will find the aggregations report under the hits (collapse the hits in the return by using the arrow)
+![Screenshot 2024-11-04 at 3 41 13 PM](https://github.com/user-attachments/assets/3192aebb-30d5-43c7-85b5-e9b01b874f7f)
+
+#### The aggregation report looks like this:  
+"buckets" give you  
++ an array of all the categories that exist
++ The name of the category `"key" : "POLITICS"`
++ The amount of documents in that category `"doc_count" : 35602`
+
 ```
   "aggregations" : {
     "by_category" : {
