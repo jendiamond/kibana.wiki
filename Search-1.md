@@ -123,6 +123,10 @@ Retrieves documents that meet a criteria
 ### Aggregations
 Summarizes data as metrics, statistics and other analytics 
 
++ The name of the aggregation is "by_category". 
++ The field you are looking for is "category"
++ The amount (size) you are looking for is up to 100
+
 ```
 GET apps-news-heading-jendiamond/_search  
 {
@@ -137,3 +141,33 @@ GET apps-news-heading-jendiamond/_search
 }
 ```
 
+### Aggregation Report
+You will find the aggregations report under the hits (collapse the hits in the return by using the arrow)
+![Screenshot 2024-11-04 at 3 41 13 PM](https://github.com/user-attachments/assets/3192aebb-30d5-43c7-85b5-e9b01b874f7f)
+
+#### The aggregation report looks like this:  
+"buckets" give you  
++ an array of all the categories that exist
++ The name of the category `"key" : "POLITICS"`
++ The amount of documents in that category `"doc_count" : 35602`
+
+```
+  "aggregations" : {
+    "by_category" : {
+      "doc_count_error_upper_bound" : 0,
+      "sum_other_doc_count" : 0,
+      "buckets" : [
+        {
+          "key" : "POLITICS",
+          "doc_count" : 35602
+        },
+        {
+          "key" : "WELLNESS",
+          "doc_count" : 17945
+        },
+        ... more
+     ]
+   }
+}
+
+```
