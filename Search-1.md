@@ -1,3 +1,7 @@
+# Searching in Elastic Search
+
+[Combination of Query & Aggregation Requests]()
+
 ## Retrieve all documents from an index
 
 ### GET apps-news-heading-jendiamond/_search
@@ -171,3 +175,7 @@ You will find the aggregations report under the hits (collapse the hits in the r
 }
 
 ```
+
+---
+
+## Combination of Query & Aggregation Requests
