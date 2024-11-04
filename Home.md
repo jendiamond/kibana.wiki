@@ -1,11 +1,14 @@
-Welcome to the kibana wiki!
 # Kibana 11-4-2024
+Be sure to be on the VPN
+
 + apps-test-current-library-website/
 + apps-news-heading-jendiamond
 
-## Upload file under Dev Management Tools 
+## [Upload files](https://kibana.library.ucla.edu/s/apps-team/app/management/ingest/ingest_pipelines)
++ Dev Management Tools 
+    + Ingest Pipelines
 
-## [Find files under](https://kibana.library.ucla.edu/s/apps-team/app/management/kibana/indexPatterns/patterns/5a5a2590-988e-11ef-8009-8de42839b8f4#/?_a=(tab:indexedFields)) 
+## [Find files](https://kibana.library.ucla.edu/s/apps-team/app/management/kibana/indexPatterns/patterns/5a5a2590-988e-11ef-8009-8de42839b8f4#/?_a=(tab:indexedFields)) 
 + **Dev Management Tools **
     + Management
         + Kibana
