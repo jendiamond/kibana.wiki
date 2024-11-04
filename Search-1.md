@@ -1,4 +1,4 @@
-# Searching in Elastic Search
+# [Searching in Elastic Search](https://www.youtube.com/watch?v=CCTgroOcyfM)
 
 [Aggregations](https://github.com/jendiamond/kibana/wiki/Search-1#aggregations) | [Combination of Query & Aggregation Requests](https://github.com/jendiamond/kibana/wiki/Search-1#combination-of-query--aggregation-requests)
 
@@ -155,6 +155,37 @@ You will find the aggregations report under the hits (collapse the hits in the r
 + The name of the category `"key" : "POLITICS"`
 + The amount of documents in that category `"doc_count" : 35602`
 
+The Syntax:
+```
+GET enter_name_of_the_index_here/_search
+{
+  "aggs": {
+    "name your aggregation here": {
+      "specify aggregation type here": {
+        "field": "name the field you want to aggregate here",
+        "size": state how many buckets you want returned here
+      }
+    }
+  }
+}
+```
+
+Like this:
+```
+GET apps-news-heading-jendiamond/_search  
+{
+  "aggs": {
+    "by_category": {
+      "terms": {
+        "field": "category",
+        "size": 100
+      }
+    }
+  }
+}
+```
+
+The result:
 ```
   "aggregations" : {
     "by_category" : {
@@ -179,3 +210,29 @@ You will find the aggregations report under the hits (collapse the hits in the r
 ---
 
 ## Combination of Query & Aggregation Requests
+
+Search for the most significant term in a category
+
+Syntax:
+```
+GET apps-news-heading-jendiamond/_search 
+{
+  "query": {
+    "match": {
+      "Enter the name of the field": "Enter the value you are looking for"
+    }
+  },
+  "aggregations": {
+    "Name your aggregation here": {
+      "significant_text": {
+        "field": "Enter the name of the field you are searching for"
+      }
+    }
+  }
+}
+```
+
+
+
+
+
