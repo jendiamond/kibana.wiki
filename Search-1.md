@@ -1,6 +1,7 @@
 # [Searching in Elastic Search](https://www.youtube.com/watch?v=CCTgroOcyfM)
 [Beginner's Crash Course to Elastic Stack - Part 2: Relevance of a search
 ](https://youtu.be/CCTgroOcyfM?si=7WtjGl3oYCHguZzQ)
+[Github](https://github.com/LisaHJung/Part-2-Understanding-the-relevance-of-your-search-with-Elasticsearch-and-Kibana-/blob/main/README.md)
 
 [Aggregations](https://github.com/jendiamond/kibana/wiki/Search-1#aggregations) | [Combination of Query & Aggregation Requests](https://github.com/jendiamond/kibana/wiki/Search-1#combination-of-query--aggregation-requests)
 
