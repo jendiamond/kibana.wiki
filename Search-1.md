@@ -222,7 +222,7 @@ You will find the aggregations report under the hits (collapse the hits in the r
 
 ---
 
-## Combination of Query & Aggregation Requests
+## Combination of a Match Query & Aggregation Requests
 
 Search for the most significant term in a category
 
