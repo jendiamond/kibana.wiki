@@ -63,32 +63,44 @@ Upload a json file from the Home page
 
 ---
 
-## Aggregate documents
+## 9. Aggregate documents
 
 
 
 ---
 
-## Boost certain fields when searching documents
+## 10. Boost certain fields when searching documents
 
 
 
 ---
 
-## Change the index schema when creating the index
+## 11. Change the index schema when creating the index
 
 
 
 ---
 
-## Perform fuzzy searches
+## 12. Perform fuzzy searches
 
 
 
 ---
 
-## Filter searchers with dates or any range or term queries
+## 13. Filter searchers with dates or any range or term queries
 
-
+```
+GET apps-news-heading-jendiamond/_search  
+{
+  "query": {
+    "range": {
+      "date": {
+        "gte": "2015-06-20",
+        "lte": "2015-09-22"
+      }
+    }
+  }
+}
+```
 
 ---
