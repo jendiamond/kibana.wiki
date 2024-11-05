@@ -1,5 +1,5 @@
 # Full Text Queries | Combined Queries | Fine Tune the Relevance of Search Results
-
+[Youtube](https://www.youtube.com/watch?v=2KgJ6TQPIIA&list=PL_mJOmq4zsHZYAyK606y7wjQtC0aoE6Es&index=3)[Github](https://github.com/LisaHJung/Part-3-Running-full-text-queries-and-combined-queries-with-Elasticsearch-and-Kibana)
 ## Match Query
 When the order or the proximity of the search terms are not as important in finding relevant docume nts
 
