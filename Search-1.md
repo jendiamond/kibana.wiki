@@ -1,4 +1,6 @@
 # [Searching in Elastic Search](https://www.youtube.com/watch?v=CCTgroOcyfM)
+[Beginner's Crash Course to Elastic Stack - Part 2: Relevance of a search
+](https://youtu.be/CCTgroOcyfM?si=7WtjGl3oYCHguZzQ)
 
 [Aggregations](https://github.com/jendiamond/kibana/wiki/Search-1#aggregations) | [Combination of Query & Aggregation Requests](https://github.com/jendiamond/kibana/wiki/Search-1#combination-of-query--aggregation-requests)
 
@@ -214,7 +216,7 @@ You will find the aggregations report under the hits (collapse the hits in the r
 
 Search for the most significant term in a category
 
-Syntax:
+**Syntax:**
 ```
 GET apps-news-heading-jendiamond/_search 
 {
@@ -233,6 +235,53 @@ GET apps-news-heading-jendiamond/_search
 }
 ```
 
+**Example:**
+```
+GET news_headlines/_search
+{
+  "query": {
+    "match": {
+      "category": "ENTERTAINMENT"
+    }
+  },
+  "aggregations": {
+    "popular_in_entertainment": {
+      "significant_text": {
+        "field": "headline"
+      }
+    }
+  }
+}
+```
+
+Response:
+```
+...
+  "aggregations" : {
+    "popular_in_entertainment" : {
+      "doc_count" : 17362,
+      "bg_count" : 209527,
+      "buckets" : [
+        {
+          "key" : "trailer",
+          "doc_count" : 410,
+          "score" : 0.20821949710931825,
+          "bg_count" : 504
+        },
+        {
+          "key" : "movie",
+          "doc_count" : 437,
+          "score" : 0.1506452864034305,
+          "bg_count" : 755
+        },
+        {
+          "key" : "kardashian",
+          "doc_count" : 349,
+          "score" : 0.1281692946451422,
+          "bg_count" : 571
+        },
+...
+```
 
 
 
