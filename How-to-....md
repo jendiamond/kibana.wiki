@@ -1,5 +1,6 @@
 ## Create an index
 
+Follow the steps to create an index
 
 
 ---
