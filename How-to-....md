@@ -1,50 +1,51 @@
-# Create an index
+## Create an index
 
 
 
-# Delete an index
+## Delete an index
 
 
 
-# Create an alias
+## Create an alias
 
 
 
-# Swap indices in an alias
+## Swap indices in an alias
 
 
 
-# Fetch a single document
+## Fetch a single document
 
 
 
-# Fetch a single alias 
+## Fetch a single alias 
 
 
 
-# Search documents using queries
+## Search documents using queries
 
 
 
-# Sort documents
+## Sort documents
 
 
 
-# Aggregate documents
+## Aggregate documents
 
 
 
-# Boost certain fields when searching documents
+## Boost certain fields when searching documents
 
 
 
-# Change the index schema when creating the index
+## Change the index schema when creating the index
 
 
 
-# Perform fuzzy searches
+## Perform fuzzy searches
 
 
 
-# Filter searchers with dates or any range or term queries
+## Filter searchers with dates or any range or term queries
+
 
