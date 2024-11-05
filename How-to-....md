@@ -5,7 +5,7 @@ Upload a json file from the Home page
 
 ---
 
-## 2. Delete an index
+## 2. [Delete an index](https://youtu.be/CCTgroOcyfM?si=RscW-TR2I7TStxu0&t=2587)
 
 **`DELETE new_headlines`**
 
