@@ -1,11 +1,11 @@
-## Create an index
+## 1. Create an index
 
 [Follow the steps to create an index](https://github.com/jendiamond/kibana/wiki#upload-files)
 Upload a json file from the Home page
 
 ---
 
-## Delete an index
+## 2. Delete an index
 
 **`DELETE new_headlines`**
 
@@ -25,37 +25,37 @@ Upload a json file from the Home page
 }
 ---
 
-## Create an alias
+## 3. Create an alias
 
 
 
 ---
 
-## Swap indices in an alias
+## 4. Swap indices in an alias
 
 
 
 ---
 
-## Fetch a single document
+## 5. Fetch a single document
 
 
 
 ---
 
-## Fetch a single alias 
+## 6. Fetch a single alias 
 
 
 
 ---
 
-## Search documents using queries
+## 7. Search documents using queries
 
 
 
 ---
 
-## Sort documents
+## 8. Sort documents
 
 
 
