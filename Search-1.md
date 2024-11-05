@@ -314,7 +314,7 @@ GET apps-news-heading-jendiamond/_search
 }
 ```
 
-Expected response from Elasticsearch:
+#### Expected response from Elasticsearch:
 
 By default, the match query uses an "OR" logic.  
 If a document contains one of the search terms,  
@@ -322,3 +322,88 @@ Elasticsearch will consider that document as a hit.
 
 "OR" logic results in higher number of hits, thereby increasing recall.  
 However, the hits are loosely related to the query and lowering precision as a result.
+
+```
+more...
+  "hits" : {
+    "total" : {
+      "value" : 955,
+      "relation" : "eq"
+    },
+    "max_score" : 22.219196,
+    "hits" : [
+      {
+        "_index" : "apps-news-heading-jendiamond",
+        "_type" : "_doc",
+        "_id" : "K4xe6ZIBxQShm_3PZweq",
+        "_score" : 22.219196,
+        "_source" : {
+          "date" : "2017-12-04",
+          "short_description" : "The two of course asked Kim Kardashian what she thought.",
+          "@timestamp" : "2017-12-04T00:00:00.000-08:00",
+          "link" : "https://www.huffingtonpost.com/entry/kendall-jenner-khloe-kardashian-decide-whether-to-buy-guns-on-keeping-up-with-the-kardashians_us_5a251d22e4b0a02abe922e5c",
+          "category" : "ENTERTAINMENT",
+          "headline" : "Kendall Jenner, Khloe Kardashian Decide Whether To Buy Guns On 'Keeping Up With The Kardashians'",
+          "authors" : "Ron Dicker"
+        }
+      },
+... more
+```
+
+## Increasing Precision
+
+We can increase precision by adding an "and" operator to the query.
+
+**Syntax:**
+```
+GET enter_name_of_index_here/_search
+{
+  "query": {
+    "match": {
+      "Specify the field you want to search": {
+        "query": "Enter search terms",
+        "operator": "and"
+      }
+    }
+  }
+}
+```
+
+**Example:**
+```
+GET news_headlines/_search
+{
+  "query": {
+    "match": {
+      "headline": {
+        "query": "Khloe Kardashian Kendall Jenner",
+        "operator": "and"
+      }
+    }
+  }
+}
+```
+
+**Results:**
+```
+    "hits" : [
+      {
+        "_index" : "apps-news-heading-jendiamond",
+        "_type" : "_doc",
+        "_id" : "K4xe6ZIBxQShm_3PZweq",
+        "_score" : 22.219196,
+        "_source" : {
+          "date" : "2017-12-04",
+          "short_description" : "The two of course asked Kim Kardashian what she thought.",
+          "@timestamp" : "2017-12-04T00:00:00.000-08:00",
+          "link" : "https://www.huffingtonpost.com/entry/kendall-jenner-khloe-kardashian-decide-whether-to-buy-guns-on-keeping-up-with-the-kardashians_us_5a251d22e4b0a02abe922e5c",
+          "category" : "ENTERTAINMENT",
+          "headline" : "Kendall Jenner, Khloe Kardashian Decide Whether To Buy Guns On 'Keeping Up With The Kardashians'",
+          "authors" : "Ron Dicker"
+        }
+      }
+    ]
+  }
+```
+
+
