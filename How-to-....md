@@ -1,7 +1,7 @@
 ## Create an index
 
-Follow the steps to create an index
-
+[Follow the steps to create an index](https://github.com/jendiamond/kibana/wiki#upload-files)
+Upload a json file from the Home page
 
 ---
 
