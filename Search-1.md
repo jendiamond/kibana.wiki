@@ -237,7 +237,7 @@ GET apps-news-heading-jendiamond/_search
 
 **Example:**
 ```
-GET news_headlines/_search
+GET apps-news-heading-jendiamond/_search  
 {
   "query": {
     "match": {
@@ -284,5 +284,41 @@ Response:
 ```
 
 
+### Precision and Recall - Increasing Recall
 
+Syntax:
+```
+GET the name of the index/_search  
+{
+  "query": {
+    "match": {
+      "Specify the field you want to search": {
+        "query": "Enter search terms"
+      }
+    }
+  }
+}
+```
 
+**Example:**
+```
+GET apps-news-heading-jendiamond/_search  
+{
+  "query": {
+    "match": {
+      "headline": {
+        "query": "Khloe Kardashian Kendall Jenner"
+      }
+    }
+  }
+}
+```
+
+Expected response from Elasticsearch:
+
+By default, the match query uses an "OR" logic.  
+If a document contains one of the search terms,  
+Elasticsearch will consider that document as a hit.
+
+"OR" logic results in higher number of hits, thereby increasing recall.  
+However, the hits are loosely related to the query and lowering precision as a result.
