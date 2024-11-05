@@ -24,7 +24,7 @@ GET apps-news-heading-jendiamond/_search
   "query": {
     "match": {
       "headline": {
-        "query": "Khloe Kardashian Kendall Jenner"
+        "query": "Shape of you"
       }
     }
   }
@@ -50,11 +50,12 @@ GET apps-news-heading-jendiamond/_search
 GET apps-news-heading-jendiamond/_search  
 {
   "query": {
-    "match": {
+    "match_phrase": {
       "headline": {
-        "query": "Khloe Kardashian Kendall Jenner"
+        "query": "Shape of You"
       }
     }
   }
 }
 ```
+
