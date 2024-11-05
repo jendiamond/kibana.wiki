@@ -2,6 +2,7 @@
 Be sure to be on the VPN
 
 [Beginner’s Crash Course to Elastic Stack - Part 3: Full text queries](https://www.youtube.com/watch?v=2KgJ6TQPIIA)
+https://uclalibrary.atlassian.net/wiki/spaces/DEV/pages/83454023/Elastic+Search+Library-website+Aggregation+queries
 
 + apps-test-current-library-website/
 + apps-news-heading-jendiamond
