@@ -4,6 +4,16 @@
 
 [Aggregations](https://github.com/jendiamond/kibana/wiki/Search-1#aggregations) | [Combination of Query & Aggregation Requests](https://github.com/jendiamond/kibana/wiki/Search-1#combination-of-query--aggregation-requests)
 
+## Precision = True Positives / True positives + False positives
+All retrieved results are a perfect match to the query. 
+Even if it means returning less documents
+
+## Recall = True Positives / True positives + False negatives
+Retrieve more results
+Even if documents may not be a perfect match
+
+---
+
 ## Retrieve all documents from an index
 
 ### GET apps-news-heading-jendiamond/_search
@@ -353,6 +363,7 @@ more...
 ## Increasing Precision
 
 We can increase precision by adding an "and" operator to the query.
+(This query makes it query TOO precise)
 
 **Syntax:**
 ```
@@ -371,7 +382,7 @@ GET enter_name_of_index_here/_search
 
 **Example:**
 ```
-GET news_headlines/_search
+GET apps-news-heading-jendiamond/_search  
 {
   "query": {
     "match": {
@@ -406,4 +417,65 @@ GET news_headlines/_search
   }
 ```
 
+---
+
+### minimum_should_match
+This parameter allows you to specify the minimum number of terms a document should have to be included in the search results.
+
+This parameter gives you more control over fine tuning precision and recall of your search.
+
+**Syntax:**
+```
+GET enter_name_of_index_here/_search
+{
+  "query": {
+    "match": {
+      "headline": {
+        "query": "Enter search term here",
+        "minimum_should_match": Enter a number here
+      }
+    }
+  }
+}
+```
+
+**Example:**
+```
+GET apps-news-heading-jendiamond/_search  
+{
+  "query": {
+    "match": {
+      "headline": {
+        "query": "Khloe Kardashian Kendall Jenner",
+        "minimum_should_match": 3
+      }
+    }
+  }
+}
+```
+
+**Result:**
+```
+    "total" : {
+      "value" : 6,
+      "relation" : "eq"
+    },
+    "max_score" : 22.219196,
+    "hits" : [
+      {
+        "_index" : "apps-news-heading-jendiamond",
+        "_type" : "_doc",
+        "_id" : "K4xe6ZIBxQShm_3PZweq",
+        "_score" : 22.219196,
+        "_source" : {
+          "date" : "2017-12-04",
+          "short_description" : "The two of course asked Kim Kardashian what she thought.",
+          "@timestamp" : "2017-12-04T00:00:00.000-08:00",
+          "link" : "https://www.huffingtonpost.com/entry/kendall-jenner-khloe-kardashian-decide-whether-to-buy-guns-on-keeping-up-with-the-kardashians_us_5a251d22e4b0a02abe922e5c",
+          "category" : "ENTERTAINMENT",
+          "headline" : "Kendall Jenner, Khloe Kardashian Decide Whether To Buy Guns On 'Keeping Up With The Kardashians'",
+          "authors" : "Ron Dicker"
+        }
+      },
+```
 
