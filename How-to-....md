@@ -23,6 +23,8 @@ Upload a json file from the Home page
       "reason" : "no such index [news_headlines]",
       ...
 }
+```
+
 ---
 
 ## 3. Create an alias
