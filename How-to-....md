@@ -29,9 +29,22 @@ Upload a json file from the Home page
 
 ## 3. Create an alias
 
+In Kibana run
+`GET _alias/apps-dev-parinita-current-ftv-website/`
+The return is something like this:
+```
+{
+  "apps-dev-ftva-local-parinita-2024-11-07t19-19-26.373z" : {
+    "aliases" : {
+      "apps-dev-parinita-current-ftv-website" : { }
+    }
+  }
+}
+```
 
+### in .env Local setup for indexing begin
+ES_ALIAS = "apps-dev-jendiamond-current-ftv-website"
 
----
 
 ## 4. Swap indices in an alias
 
