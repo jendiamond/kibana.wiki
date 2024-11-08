@@ -1,3 +1,22 @@
+
+```
+GET apps-dev-ftva-local-jendiamond-2024-11-08t20-42-43.258z/_search
+{
+  "size": 0, 
+  
+  "aggs": {
+    "Type Handle": {
+      "terms": {
+        "field": "typeHandle.keyword",
+        "size": 100
+      }
+    }
+  }
+}
+```
+
+This returned:
+```
 {
   "took" : 2,
   "timed_out" : false,
@@ -40,3 +59,4 @@
     }
   }
 }
+```
