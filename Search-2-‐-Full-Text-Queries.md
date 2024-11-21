@@ -59,3 +59,17 @@ GET apps-news-heading-jendiamond/_search
 }
 ```
 
+```
+
+GET apps-news-heading-jendiamond/_search
+{
+    "query": {
+        "match_all": {
+          "headline": {
+            "query": "Shape of You"
+          }
+      }
+    }
+}
+```
+
